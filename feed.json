@@ -138,7 +138,7 @@
         {
             "id": "https://Tuskrus.github.io/1-co-ban-ve-bien-trong-javascript.html",
             "url": "https://Tuskrus.github.io/1-co-ban-ve-bien-trong-javascript.html",
-            "title": "1. Cơ bản về biến trong JavaScript",
+            "title": "1: Cơ bản về biến trong JavaScript",
             "summary": "Trong JavaScript, biến là nơi lưu trữ dữ liệu. Kể từ phiên bản ES6, chúng ta có 3 cách chính để khai báo: let: Khai báo biến có thể thay đổi giá trị (thay thế cho var cũ). const: Khai báo hằng số (giá trị&hellip;",
             "content_html": "<p data-path-to-node=\"6\">Trong JavaScript, biến là nơi lưu trữ dữ liệu. Kể từ phiên bản ES6, chúng ta có 3 cách chính để khai báo:</p>\n<ul data-path-to-node=\"7\">\n<li>\n<p data-path-to-node=\"7,0,0\"><strong data-path-to-node=\"7,0,0\" data-index-in-node=\"0\"><code data-path-to-node=\"7,0,0\" data-index-in-node=\"0\">let</code></strong>: Khai báo biến có thể thay đổi giá trị (thay thế cho <code data-path-to-node=\"7,0,0\" data-index-in-node=\"57\">var</code> cũ).</p>\n</li>\n<li>\n<p data-path-to-node=\"7,1,0\"><strong data-path-to-node=\"7,1,0\" data-index-in-node=\"0\"><code data-path-to-node=\"7,1,0\" data-index-in-node=\"0\">const</code></strong>: Khai báo hằng số (giá trị không đổi sau khi gán).</p>\n</li>\n<li>\n<p data-path-to-node=\"7,2,0\"><strong data-path-to-node=\"7,2,0\" data-index-in-node=\"0\"><code data-path-to-node=\"7,2,0\" data-index-in-node=\"0\">var</code></strong>: Cách cũ, có phạm vi hàm (function scope), hiện ít được khuyến khích dùng.</p>\n</li>\n</ul>\n<p>Khi mới học mình nghỉ chỉ cần có var là đủ và mình không hiểu tại sao lại chia thêm '<code>let</code>' và '<code>const</code>', nhưng sau khi đã học qua thì mình thấy rằng khi dùng <code><strong>var</strong></code>  có thể được gọi trước khi khai báo (trả về <code data-path-to-node=\"7,0,0\" data-index-in-node=\"73\">undefined</code>), gây ra những lỗi cực kỳ khó chịu. Nhưng với <code data-path-to-node=\"7,1,0\" data-index-in-node=\"17\">let</code> và <code data-path-to-node=\"7,1,0\" data-index-in-node=\"24\">const</code>, biến chỉ tồn tại trong cặp ngoặc <code data-path-to-node=\"7,1,0\" data-index-in-node=\"64\">{}</code>. Điều này giúp quản lý bộ nhớ tốt hơn và tránh xung đột tên biến.</p>\n<p>Mình khuyên các bạn luôn dùng <code data-path-to-node=\"7,2,0\" data-index-in-node=\"22\">const</code> mặc định. Chỉ chuyển sang <code data-path-to-node=\"7,2,0\" data-index-in-node=\"54\">let</code> khi bạn chắc chắn giá trị đó cần được gán lại.</p>\n<p> </p>",
             "author": {
@@ -147,7 +147,7 @@
             "tags": [
             ],
             "date_published": "2025-12-27T20:47:26+07:00",
-            "date_modified": "2025-12-27T20:47:26+07:00"
+            "date_modified": "2025-12-27T23:28:16+07:00"
         }
     ]
 }
