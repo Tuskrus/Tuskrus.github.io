@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>ThuyVy_Blog</title>
+    <link href="https://Tuskrus.github.io/feed.xml" rel="self" />
+    <link href="https://Tuskrus.github.io" />
+    <updated>2025-12-27T22:57:57+07:00</updated>
+    <author>
+        <name>Vy</name>
+    </author>
+    <id>https://Tuskrus.github.io</id>
+
+    <entry>
+        <title>MỤC TỔNG HỢP KIẾN THỨC</title>
+        <author>
+            <name>Vy</name>
+        </author>
+        <link href="https://Tuskrus.github.io/muc-tong-hop-kien-thuc.html"/>
+        <id>https://Tuskrus.github.io/muc-tong-hop-kien-thuc.html</id>
+
+        <updated>2025-12-27T22:57:57+07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Và dưới đây là những link đường dẫn tới những bài cho tất cả kiến thức mình ghi trong blog nhưng sâu và rõ ràng hơn https://www.tutorialspoint.com/java/java_socket_programming.htm https://www.baeldung.com/java-exceptions https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch https://www.geeksforgeeks.org/java/object-oriented-programming-oops-concept-in-java/ https://www.freecodecamp.org/news/scope-closures-and-hoisting-in-javascript/ https://javascript.info/array-methods https://www.w3schools.com/java/java_for_loop.asp https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html https://developer.mozilla.org/enUS/docs/Learn_web_development/Core/Scripting/Variables Mình mong những bạn ghé qua các web này để&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Và dưới đây là những link đường dẫn tới những bài cho tất cả kiến thức mình ghi trong blog nhưng sâu và rõ ràng hơn</p>
+<p><a href="https://www.tutorialspoint.com/java/java_socket_programming.htm https://www.baeldung.com/java-exceptions https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch https://www.geeksforgeeks.org/java/object-oriented-programming-oops-concept-in-java/ https://www.freecodecamp.org/news/scope-closures-and-hoisting-in-javascript/ https://javascript.info/array-methods https://www.w3schools.com/java/java_for_loop.asp https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Variables" target="_blank" rel="noopener noreferrer">https://www.tutorialspoint.com/java/java_socket_programming.htm</a><br><a href="https://www.baeldung.com/java-exceptions" target="_blank" rel="noopener noreferrer">https://www.baeldung.com/java-exceptions</a><br><a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch" target="_blank" rel="noopener noreferrer">https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch</a><br><a href="https://www.geeksforgeeks.org/java/object-oriented-programming-oops-concept-in-java/" target="_blank" rel="noopener noreferrer">https://www.geeksforgeeks.org/java/object-oriented-programming-oops-concept-in-java/</a><br><a href="https://www.freecodecamp.org/news/scope-closures-and-hoisting-in-javascript/" target="_blank" rel="noopener noreferrer">https://www.freecodecamp.org/news/scope-closures-and-hoisting-in-javascript/</a><br><a href="https://javascript.info/array-methods" target="_blank" rel="noopener noreferrer">https://javascript.info/array-methods</a><br><a href="https://www.w3schools.com/java/java_for_loop.asp" target="_blank" rel="noopener noreferrer">https://www.w3schools.com/java/java_for_loop.asp</a><br><a href="https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html" target="_blank" rel="noopener noreferrer">https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html</a><br><a href="https://developer.mozilla.org/enUS/docs/Learn_web_development/Core/Scripting/Variables" target="_blank" rel="noopener noreferrer">https://developer.mozilla.org/enUS/docs/Learn_web_development/Core/Scripting/Variables</a></p>
+<p>Mình mong những bạn ghé qua các web này để có thể hiểu sâu và có thêm nhiều kiến thức cho bản thân hơn nữa, mình chúc các bạn thành công trên con đường học tập trong hiện tại và tương lai.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>9: Khi Các Máy Tính &quot;Trò Chuyện&quot; – Socket Java</title>
+        <author>
+            <name>Vy</name>
+        </author>
+        <link href="https://Tuskrus.github.io/9-khi-cac-may-tinh-tro-chuyen-socket-java.html"/>
+        <id>https://Tuskrus.github.io/9-khi-cac-may-tinh-tro-chuyen-socket-java.html</id>
+
+        <updated>2025-12-27T21:48:24+07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Nếu những tuần trước mình chỉ làm việc với máy tính của chính mình, thì tuần cuối cùng, mình chính thức vươn ra ngoài. - Không còn là nút bấm, biến, vòng lặp… - Mà là máy A nói chuyện với máy B Và cảm&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <h2 data-path-to-node="45"> </h2>
+<p data-start="289" data-end="421">Nếu những tuần trước mình chỉ làm việc với <strong data-start="332" data-end="359">máy tính của chính mình</strong>,<br data-start="360" data-end="363">thì <strong data-start="367" data-end="385">tuần cuối cùng</strong>, mình chính thức <strong data-start="403" data-end="420">vươn ra ngoài</strong>.</p>
+<p data-start="423" data-end="505">- Không còn là nút bấm, biến, vòng lặp…</p>
+<p data-start="423" data-end="505">- Mà là <strong data-start="475" data-end="505">máy A nói chuyện với máy B</strong></p>
+<p data-start="507" data-end="534">Và cảm giác khi chương trình chạy mà không gặp vấn đề gì hết… <strong data-start="523" data-end="533">rất đã</strong>.</p>
+<ul data-path-to-node="47">
+<li>
+<p data-path-to-node="47,0,0"><strong data-path-to-node="47,0,0" data-index-in-node="0">IP &amp; Port:</strong> Hiểu về địa chỉ nhà và số cửa của các ứng dụng trên internet.</p>
+</li>
+</ul>
+<h3 data-start="597" data-end="613">IP và Port là gì?</h3>
+<p data-start="615" data-end="684"><strong data-start="615" data-end="629">- IP Address</strong> giống như <strong data-start="640" data-end="655">địa chỉ nhà</strong> của một máy tính trong mạng. Ví dụ như: <strong>192.168.1.10</strong> nghĩa là <strong>“Máy tính này đang ở vị trí này trong mạng”</strong></p>
+<p data-start="615" data-end="684"><strong>- </strong>Một máy tính <strong data-start="813" data-end="844">không chỉ chạy một ứng dụng</strong>.</p>
+<ul data-start="847" data-end="889">
+<li data-start="847" data-end="864">
+<p data-start="849" data-end="864">Trình duyệt web</p>
+</li>
+<li data-start="865" data-end="871">
+<p data-start="867" data-end="871">Chat</p>
+</li>
+<li data-start="872" data-end="882">
+<p data-start="874" data-end="882">Database</p>
+</li>
+<li data-start="883" data-end="889">
+<p data-start="885" data-end="889">Game</p>
+</li>
+</ul>
+<p data-start="891" data-end="945"><strong>=&gt; Port</strong> chính là <strong data-start="908" data-end="918">số cửa</strong> để phân biệt các ứng dụng. Ví dụ </p>
+<ul data-start="954" data-end="1010">
+<li data-start="954" data-end="972">
+<p data-start="956" data-end="972">Web: <code data-start="961" data-end="965">80</code>, <code data-start="967" data-end="972">443</code></p>
+</li>
+<li data-start="973" data-end="991">
+<p data-start="975" data-end="991">Chat app: <code data-start="985" data-end="991">5000</code></p>
+</li>
+<li data-start="992" data-end="1010">
+<p data-start="994" data-end="1010">Database: <code data-start="1004" data-end="1010">3306</code></p>
+</li>
+</ul>
+<p data-start="615" data-end="684">Tóm lại bạn có thể coi IP = Địa chỉ nhà và Port = Số phòng</p>
+<ul data-path-to-node="47">
+<li>
+<p data-path-to-node="47,1,0"><strong data-path-to-node="47,1,0" data-index-in-node="0">TCP/IP:</strong> Sau khi biết <strong data-start="1415" data-end="1432">địa chỉ + cửa</strong>, ta cần một cách <strong data-start="1450" data-end="1477">nói chuyện đáng tin cậy đó là lúc TCP/IP xuất hiện. </strong></p>
+</li>
+</ul>
+<h3 data-start="1521" data-end="1539">TCP làm gì?</h3>
+<p data-start="1541" data-end="1558">TCP đảm bảo rằng:</p>
+<ul data-start="1559" data-end="1609">
+<li data-start="1559" data-end="1575">
+<p data-start="1561" data-end="1575">Gửi đủ dữ liệu</p>
+</li>
+<li data-start="1576" data-end="1589">
+<p data-start="1578" data-end="1589">Đúng thứ tự</p>
+</li>
+<li data-start="1590" data-end="1609">
+<p data-start="1592" data-end="1609">Không mất gói tin</p>
+</li>
+</ul>
+<p data-start="1611" data-end="1646"> Không phải gửi đại rồi… cầu may. Qua quá trình “bắt tay 3 bước” (3-way handshake)</p>
+<pre data-start="1611" data-end="1646">Client  ---&gt;  "Tôi muốn kết nối"<br>Server  ---&gt;  "Ok, tôi nghe đây"<br>Client  ---&gt;  "Xác nhận, bắt đầu nói chuyện"</pre>
+<p data-start="1611" data-end="1646"> </p>
+<ul data-path-to-node="47">
+<li>
+<p data-path-to-node="47,2,0"><strong data-path-to-node="47,2,0" data-index-in-node="0">Đây là ví dụ mô hình chat cơ bản</strong> : Máy A gửi -  server nhận - server chuyển cho máy B</p>
+</li>
+</ul>
+<pre>Máy A (Client)  ---&gt;  Server  ---&gt;  Máy B (Client)</pre>
+<p>Nguyên tắc hoạt động cơ bản:</p>
+<ol>
+<li data-start="2543" data-end="2567">
+<p data-start="2546" data-end="2567">Server mở cổng (Port)</p>
+</li>
+<li data-start="2568" data-end="2599">
+<p data-start="2571" data-end="2599">Client kết nối tới IP + Port</p>
+</li>
+<li data-start="2600" data-end="2622">
+<p data-start="2603" data-end="2622">Client gửi tin nhắn</p>
+</li>
+<li data-start="2623" data-end="2651">
+<p data-start="2626" data-end="2651">Server nhận &amp; chuyển tiếp</p>
+</li>
+<li data-start="2652" data-end="2676">
+<p data-start="2655" data-end="2676">Client khác nhận được</p>
+</li>
+</ol>
+<p data-start="3357" data-end="3392"><strong>Thế là hết Brain Power– Chuẩn blog tổng kết</strong><br>Từ những dòng code chạy trên một máy,<br data-start="3433" data-end="3436">mình đã tạo ra được kết nối giữa hai máy.<br data-start="3483" data-end="3486">Và khoảnh khắc đó khiến mình tin rằng:<br data-start="3526" data-end="3529">lập trình không chỉ là code – mà là xây cầu giao tiếp.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>8: Đừng Để Chương Trình &quot;Chết&quot; – Try-Catch Trong Java</title>
+        <author>
+            <name>Vy</name>
+        </author>
+        <link href="https://Tuskrus.github.io/8-dung-de-chuong-trinh-chet-try-catch-trong-java.html"/>
+        <id>https://Tuskrus.github.io/8-dung-de-chuong-trinh-chet-try-catch-trong-java.html</id>
+
+        <updated>2025-12-27T21:48:12+07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Lỗi (Exception) là điều không thể tránh khỏi. Quan trọng là cách ta đối xử với nó. Checked vs Unchecked Exception: Có những lỗi Java bắt bạn phải xử lý ngay lúc viết (như lỗi đọc file), có những lỗi chỉ xuất hiện khi chạy&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p data-path-to-node="41">Lỗi (Exception) là điều không thể tránh khỏi. Quan trọng là cách ta đối xử với nó.</p>
+<ul data-path-to-node="42">
+<li>
+<p data-path-to-node="42,0,0"><strong data-path-to-node="42,0,0" data-index-in-node="0">Checked vs Unchecked Exception:</strong> Có những lỗi Java bắt bạn phải xử lý ngay lúc viết (như lỗi đọc file), có những lỗi chỉ xuất hiện khi chạy (như chia cho số 0). Ví dụ như:</p>
+</li>
+</ul>
+<pre>//Không xử lý Exception<br>int a = 10;<br>int b = 0;<br><br>int c = a / b; // 💥 chương trình sập ngay</pre>
+<p>Chương trình <strong data-start="808" data-end="825">dừng đột ngột</strong>, không kịp nói lời tạm biệt.</p>
+<p>Lý do: Trong toán học cơ bản, phép chia cho số 0 là <strong data-path-to-node="2" data-index-in-node="45">không xác định (undefined)</strong>. Máy tính thực hiện phép chia bằng cách trừ liên tiếp. Nếu bạn lấy 10 chia cho 0, máy tính sẽ cố gắng trừ 0 khỏi 10 vô tận mà kết quả vẫn không thay đổi. Để bảo vệ hệ thống khỏi việc rơi vào trạng thái tính toán vô hạn, Java sẽ chủ động ngắt chương trình và ném ra một ngoại lệ (Exception).</p>
+<pre>//Có xử lý Exception<br>try {<br>    int c = a / b;<br>} catch (Exception e) {<br>    System.out.println("Có lỗi xảy ra!");<br>}</pre>
+<p>Exception giống như tai nạn giao thông vậy. Không ai muốn, nhưng phải <strong>chuẩn bị thắng gắp. </strong></p>
+<h2 data-start="1120" data-end="1189">Checked vs Unchecked Exception – Lỗi biết trước và lỗi bất ngờ</h2>
+<p data-start="1191" data-end="1232">Java chia Exception thành <strong data-start="1217" data-end="1231">2 loại lớn</strong>.</p>
+<p><strong>Checked Exception: </strong>Đây là những lỗi có thể đoán trước và java bắt buộc bạn phải xử lý.</p>
+<h3 data-start="1506" data-end="1547">Ví dụ đọc file (Checked Exception)</h3>
+<div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary">
+<div class="sticky top-[calc(--spacing(9)+var(--header-height))] @w-xl/main:top-9">
+<div class="absolute end-0 bottom-0 flex h-9 items-center pe-2">
+<div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"> </div>
+</div>
+</div>
+<pre class="overflow-y-auto p-4" dir="ltr">FileReader fr = new FileReader("data.txt");</pre>
+</div>
+<p data-start="1606" data-end="1645"> Java báo lỗi ngay khi <strong data-start="1631" data-end="1644">viết code</strong>:</p>
+<blockquote data-start="1647" data-end="1691">
+<p data-start="1649" data-end="1691">unhandled exception: FileNotFoundException</p>
+</blockquote>
+<p data-start="1693" data-end="1716"> Bắt buộc phải xử lý:</p>
+<div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary">
+<div class="sticky top-[calc(--spacing(9)+var(--header-height))] @w-xl/main:top-9">
+<div class="absolute end-0 bottom-0 flex h-9 items-center pe-2">
+<div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"> </div>
+</div>
+</div>
+<pre class="overflow-y-auto p-4" dir="ltr">try {<br>    FileReader fr = new FileReader("data.txt");<br>} catch (FileNotFoundException e) {<br>    System.out.println("Không tìm thấy file!");<br>}</pre>
+</div>
+<p>Check Exception giống như bạn coi dự báo thời tiết vậy, ''sắp mưa rồi nhớ chuẩn bị trước'' </p>
+<h2 data-start="1997" data-end="2051">Unchecked Exception – Lỗi chỉ lộ mặt khi chạy</h2>
+<p data-start="2053" data-end="2066">Những lỗi như:</p>
+<ul data-start="2067" data-end="2135">
+<li data-start="2067" data-end="2096">
+<p data-start="2069" data-end="2096">Java <strong data-start="2074" data-end="2086">không ép</strong> bạn xử lý</p>
+</li>
+<li data-start="2097" data-end="2135">
+<p data-start="2099" data-end="2135">Chỉ xảy ra khi <strong data-start="2114" data-end="2135">chạy chương trình</strong></p>
+</li>
+</ul>
+<h3 data-start="2142" data-end="2176">Ví dụ kinh điển: Chia cho 0</h3>
+<div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary">
+<div class="sticky top-[calc(--spacing(9)+var(--header-height))] @w-xl/main:top-9">
+<div class="absolute end-0 bottom-0 flex h-9 items-center pe-2">
+<div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"> </div>
+</div>
+</div>
+<pre class="overflow-y-auto p-4" dir="ltr">int x = 10 / 0;</pre>
+</div>
+<p data-start="2207" data-end="2253">Code <strong data-start="2215" data-end="2228">viết được </strong>nhưng <strong data-start="2238" data-end="2253">chạy là sập, </strong>này giống như bạn sống 1 mình không ai bắt bạn đội mũ bảo hiểm khi ra ngoài nhưng khi té xe ngoài đường là <strong>lỗi thật</strong> (ouch).</p>
+<p data-start="2207" data-end="2253">Suy ra  Unchecked Exception = <strong data-start="2403" data-end="2421">rủi ro tiềm ẩn</strong></p>
+<ul data-path-to-node="42">
+<li>
+<p data-path-to-node="42,1,0"><strong data-path-to-node="42,1,0" data-index-in-node="0">Finally:</strong> Khối lệnh "trung thành". Dù code có lỗi hay không, <code data-path-to-node="42,1,0" data-index-in-node="60">finally</code> vẫn luôn chạy để đóng các tài nguyên, giúp máy tính không bị "leak" bộ nhớ thường gọi là <strong>memory leak</strong>. Ví dụ thực tế: Đọc file.</p>
+</li>
+</ul>
+<pre>FileReader fr = null;<br><br>try {<br>    fr = new FileReader("data.txt");<br>    // xử lý file<br>} catch (Exception e) {<br>    System.out.println("Có lỗi!");<br>} finally {<br>    try {<br>        if (fr != null) fr.close();<br>    } catch (Exception e) {<br>        e.printStackTrace();<br>    }<br>}<br>//Dù có lỗi hay không → <code data-start="3181" data-end="3190">close()</code> <strong data-start="3191" data-end="3203">vẫn chạy</strong></pre>
+<h3 data-start="3210" data-end="3246">Ví dụ đời thường </h3>
+<p data-start="3248" data-end="3274">Bạn mượn sách thư viện:</p>
+<ul data-start="3275" data-end="3322">
+<li data-start="3275" data-end="3298">
+<p data-start="3277" data-end="3298">Dù đọc xong hay bỏ dở</p>
+</li>
+<li data-start="3299" data-end="3322">
+<p data-start="3301" data-end="3322"><strong data-start="3301" data-end="3322">Vẫn phải trả sách</strong></p>
+</li>
+</ul>
+<p data-start="3324" data-end="3357">Vậy <code data-start="3327" data-end="3336">finally</code> = <strong data-start="3339" data-end="3357">trả tài nguyên</strong></p>
+<pre data-start="3324" data-end="3357">Hình minh họa finally:<br>try<br> |<br> |-- code chạy<br> |<br>catch (nếu lỗi)<br> |<br>finally  ---&gt; LUÔN CHẠY<br><br></pre>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>7: Kết Nối Thế Giới Với Fetch API</title>
+        <author>
+            <name>Vy</name>
+        </author>
+        <link href="https://Tuskrus.github.io/7-ket-noi-the-gioi-voi-fetch-api.html"/>
+        <id>https://Tuskrus.github.io/7-ket-noi-the-gioi-voi-fetch-api.html</id>
+
+        <updated>2025-12-27T21:48:05+07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Làm web mà không có dữ liệu thực thì chỉ là "trang giấy chết". Tuần này mình học cách lấy dữ liệu từ Server về. Asynchronous (Bất đồng bộ): Hiểu được tại sao fetch lại chạy sau các lệnh khác dù nó nằm ở dòng&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <h2 data-path-to-node="35"> </h2>
+<p data-path-to-node="36">Làm web mà không có dữ liệu thực thì chỉ là "trang giấy chết". Tuần này mình học cách lấy dữ liệu từ Server về.</p>
+<ul data-path-to-node="37">
+<li>
+<p data-path-to-node="37,0,0"><strong data-path-to-node="37,0,0" data-index-in-node="0">Asynchronous (Bất đồng bộ):</strong> Hiểu được tại sao <code data-path-to-node="37,0,0" data-index-in-node="46">fetch</code> lại chạy sau các lệnh khác dù nó nằm ở dòng trên.</p>
+</li>
+</ul>
+<p>Câu hỏi kinh điển của người mới</p>
+<pre>console.log("A");<br><br>fetch("https://api.example.com/data");<br><br>console.log("B");</pre>
+<p>Kết quả in ra sẽ là:</p>
+<pre><br>A<br>B<br>(data trả về sau)</pre>
+<p><strong data-start="857" data-end="864">Ủa?</strong><br data-start="864" data-end="867"><code data-start="867" data-end="874">fetch</code> nằm ở giữa, sao nó không chạy trước <code data-start="911" data-end="914">B</code>? Câu trả lời ngắn gọn là JavaScript <strong data-start="965" data-end="978">không chờ</strong> những việc <strong data-start="990" data-end="1007">mất thời gian</strong> (gọi API, đọc file, chờ server). Những việc đó được gọi là <strong data-start="1071" data-end="1101">bất đồng bộ (Asynchronous)</strong>.</p>
+<pre>Code chạy từ trên xuống:<br><br>console.log("A")  ---&gt; chạy ngay<br>fetch(API)        ---&gt; gửi yêu cầu rồi để đó<br>console.log("B")  ---&gt; chạy tiếp<br><br>API trả về  ------&gt; xử lý sau</pre>
+<p>JavaScript chọn cách làm thông minh hơn là:<br data-start="1777" data-end="1780">“Tôi không chờ Server, tôi còn việc khác phải làm.”</p>
+<ul data-path-to-node="37">
+<li>
+<p data-path-to-node="37,1,0"><strong data-path-to-node="37,1,0" data-index-in-node="0">Promises &amp; Async/Await:</strong> Cách xử lý đợi dữ liệu trả về một cách mượt mà, không làm đứng trang web của người dùng. Những người mới vào hay người không biết gì về công nghệ sẽ hay nói câu “Phải chờ dữ liệu xong rồi mới chạy tiếp” khi bạn thấy cái gì đó đang load đó là câu nói không chính xác cho lắm vì khi  JavaScript <strong data-start="2006" data-end="2018">chờ thật</strong>, thì:</p>
+<ul data-start="2025" data-end="2083">
+<li data-start="2025" data-end="2046">
+<p data-start="2027" data-end="2046">Trang web sẽ <strong data-start="2040" data-end="2046">đơ</strong></p>
+</li>
+<li data-start="2047" data-end="2065">
+<p data-start="2049" data-end="2065">Không click được</p>
+</li>
+<li data-start="2066" data-end="2083">
+<p data-start="2068" data-end="2083">Không cuộn được</p>
+</li>
+</ul>
+<p data-start="2085" data-end="2121">Suy ra trải nghiệm người dùng = thảm họa.</p>
+<p data-start="2085" data-end="2121"> </p>
+<strong>A) Promise – “Tôi hứa sẽ trả kết quả”</strong> Khi dùng <code data-start="2182" data-end="2189">fetch</code>, bạn nhận được một <strong data-start="2209" data-end="2220">Promise</strong>.</li>
+</ul>
+<pre>fetch(url)<br>  .then(response =&gt; response.json())<br>  .then(data =&gt; {<br>      console.log(data);<br>  });</pre>
+<p data-start="2331" data-end="2364">Promise có thể ở 3 trạng thái:</p>
+<ul>
+<li style="list-style-type: none;">
+<ul style="list-style-type: circle;" data-start="2365" data-end="2427">
+<li data-start="2365" data-end="2385">
+<p data-start="2367" data-end="2385">pending (đang chờ)</p>
+</li>
+<li data-start="2386" data-end="2410">
+<p data-start="2388" data-end="2410">fulfilled (thành công)</p>
+</li>
+<li data-start="2411" data-end="2427">
+<p data-start="2413" data-end="2427">rejected (lỗi)</p>
+</li>
+</ul>
+</li>
+</ul>
+<h3 data-start="2434" data-end="2457">Ví dụ đời thường</h3>
+<p data-start="2459" data-end="2476"> Bạn ship hàng:</p>
+<ul>
+<li style="list-style-type: none;">
+<ul style="list-style-type: circle;" data-start="2478" data-end="2590">
+<li data-start="2478" data-end="2517">
+<p data-start="2480" data-end="2517">Người bán nói: <em data-start="2495" data-end="2517">“3 ngày nữa có hàng”</em></p>
+</li>
+<li data-start="2518" data-end="2537">
+<p data-start="2520" data-end="2537">Đó là <strong data-start="2526" data-end="2537">Promise</strong></p>
+</li>
+<li data-start="2538" data-end="2564">
+<p data-start="2540" data-end="2564">Khi hàng tới → fulfilled</p>
+</li>
+<li data-start="2565" data-end="2590">
+<p data-start="2567" data-end="2590">Nếu mất hàng → rejected</p>
+</li>
+</ul>
+</li>
+</ul>
+<p>Vậy thì Promise = <strong data-start="2605" data-end="2643">lời hứa về dữ liệu trong tương lai</strong></p>
+<p><strong>B)</strong> <strong>Async / Await</strong> – Viết code như đang chờ, nhưng web không bị đơ<br>Promise đúng nhưng… <strong data-start="2742" data-end="2757">hơi khó đọc/nhìn </strong>so với <strong>async / await</strong><br><br></p>
+<pre>async function loadData() {<br>    const response = await fetch(url);<br>    const data = await response.json();<br>    console.log(data);<br>}</pre>
+<p>Nhìn như "Đợi dữ liệu xong rồi mới xử lý" nhưng thực tế web vẫn mượt và JS không bị block (Nhưng đứng web á) <code data-start="3257" data-end="3264">await</code> chỉ làm code <strong data-start="3278" data-end="3292">dễ đọc hơn</strong>, chứ <strong data-start="3302" data-end="3334">không làm trang web đứng lại</strong>.</p>
+<p>Hình minh họa Async / Await:</p>
+<pre>async function<br>|<br>|-- await fetch()  ---&gt; JS tạm rẽ nhánh<br>|<br>|-- xử lý data     ---&gt; quay lại khi xong</pre>
+<ul>
+<li>
+<p data-path-to-node="37,2,0"><strong data-path-to-node="37,2,0" data-index-in-node="0">Thực hành:</strong> Mình đã thử gọi API thời tiết và thấy nó hiện lên màn hình – cảm giác cực kỳ phấn khích!</p>
+</li>
+</ul>
+<pre>&lt;h2 id="weather"&gt;&lt;/h2&gt;<br><br>&lt;script&gt;<br>async function getWeather() {<br>    const res = await fetch("https://api.open-meteo.com/v1/forecast?latitude=10.8&amp;longitude=106.6&amp;current_weather=true");<br>    const data = await res.json();<br><br>    document.getElementById("weather").innerText =<br>        "Nhiệt độ: " + data.current_weather.temperature + "°C";<br>}<br><br>getWeather();<br>&lt;/script&gt;</pre>
+<p>Kết quả: <strong data-start="4042" data-end="4068">Không phải dữ liệu giả, k</strong><strong data-start="4071" data-end="4093">hông phải console và h</strong><strong data-start="4096" data-end="4123">iện thật trên màn hình</strong></p>
+<pre>Nhiệt độ: 32°C // &lt;- đây là kết quả tại thời điểm đó</pre>
+<p>Từ lúc gọi được API, mình nhận ra:<br data-start="4476" data-end="4479">Web không chỉ là giao diện, mà là <strong data-start="4515" data-end="4558">cầu nối giữa người dùng và dữ liệu thật</strong>.<br data-start="4559" data-end="4562">Và bất đồng bộ chính là thứ giúp cây cầu đó <strong data-start="4608" data-end="4639">mượt, nhanh và không bị tắc</strong>.</p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>6: Thế Giới Đối Tượng (OOP) Trong Java</title>
+        <author>
+            <name>Vy</name>
+        </author>
+        <link href="https://Tuskrus.github.io/6-the-gioi-doi-tuong-oop-trong-java.html"/>
+        <id>https://Tuskrus.github.io/6-the-gioi-doi-tuong-oop-trong-java.html</id>
+
+        <updated>2025-12-27T21:47:51+07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Theo mình đây là nội dung khó nhất nhưng cũng thú vị nhất. Mọi thứ trong Java đều xoay quanh Object. OOP sinh ra để code dễ mở rộng – dễ bảo trì – dễ hiểu cho người khác. Ở đây mình nói về 2&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p data-path-to-node="31">Theo mình đây là nội dung khó nhất nhưng cũng thú vị nhất. Mọi thứ trong Java đều xoay quanh Object. OOP sinh ra để code <strong data-start="446" data-end="498">dễ mở rộng – dễ bảo trì – dễ hiểu cho người khác</strong>.</p>
+<p data-start="501" data-end="568">Ở đây mình nói về <strong data-start="521" data-end="567">2 khái niệm quan trọng nhất và dễ gặp nhất</strong>:</p>
+<ul data-path-to-node="32">
+<li>
+<p data-path-to-node="32,0,0"><strong data-path-to-node="32,0,0" data-index-in-node="0">Kế thừa (Inheritance):</strong> Tại sao phải viết lại thuộc tính "Tên", "Tuổi" cho cả lớp <code data-path-to-node="32,0,0" data-index-in-node="81">Student</code> và <code data-path-to-node="32,0,0" data-index-in-node="92">Teacher</code> khi ta có thể tạo lớp <code data-path-to-node="32,0,0" data-index-in-node="122">Person</code> để kế thừa? Như này:</p>
+</li>
+</ul>
+<pre>class Student {<br>    String ten; <br>    int tuoi;<br>    String maSinhVien;<br>}<br><br>class Teacher {<br>    String ten;<br>    int tuoi;<br>    String monDay;<br>}</pre>
+<p>Bạn sẽ thấy <code>ten</code> và <code>tuoi</code>bị lặp lại y chang và nếu bạn đổi <code>ten</code> thành <code>hoTen</code> và thêm cả <code>gioiTinh</code> nữa thì bạn phải sửa <strong data-start="1060" data-end="1074">cả 2 class</strong>, thậm chí 10 class khác nữa. Bạn cần nhận ra class Student và Teacher đều là một dạng của "Con người" hay "Person" nên điều bạn cần làm là tạo một lớp cha cho <code>Person</code></p>
+<pre>class Person {<br>    String ten;<br>    int tuoi;<br>}</pre>
+<p>Sau đó <strong data-start="1320" data-end="1331">kế thừa</strong>:</p>
+<pre>class Student extends Person {<br>    String maSinhVien;<br>}<br><br>class Teacher extends Person {<br>    String monDay;<br>}</pre>
+<p>Thế nên Student và Teacher <strong data-start="1728" data-end="1766">không cần khai báo lại tên và tuổi</strong>, vì họ <strong data-start="1774" data-end="1790">đã là Person</strong> rồi.<br data-start="1795" data-end="1798">Cái gì chung thì để ở lớp cha, cái gì riêng thì để ở lớp con.</p>
+<ul data-path-to-node="32">
+<li>
+<p data-path-to-node="32,1,0"><strong data-path-to-node="32,1,0" data-index-in-node="0">Đóng gói (Encapsulation):</strong> Bảo vệ dữ liệu bằng <code data-path-to-node="32,1,0" data-index-in-node="46">private</code> và chỉ cho phép truy cập qua <code data-path-to-node="32,1,0" data-index-in-node="83">getter/setter</code>. Giống như việc bạn không thể tự ý vào chỉnh sửa não của người khác mà phải thông qua "giao tiếp".<strong> Lưu Ý</strong> không nên đóng gói như này:</p>
+</li>
+</ul>
+<pre>class Person {<br>    public int tuoi;<br>}</pre>
+<p>hoặc như này</p>
+<pre>Person p = new Person();<br>p.tuoi = -100; // ??? vô lý nhưng mà chương trình vẫn chạy được, Hay!</pre>
+<p>Còn đây là cách đóng gói đúng cách:</p>
+<ul>
+<li data-start="2591" data-end="2619">
+<p data-start="2593" data-end="2619"><strong data-start="2593" data-end="2607">Ẩn dữ liệu trong</strong> (<code data-start="2609" data-end="2618">private</code>)</p>
+</li>
+<li data-start="2620" data-end="2667">
+<p data-start="2622" data-end="2667"><strong data-start="2622" data-end="2649">Truy cập qua trung gian</strong> (getter / setter)</p>
+</li>
+</ul>
+<pre>class Person {<br>    private int tuoi;<br><br>    public int getTuoi() {<br>        return tuoi;<br>    }<br><br>    public void setTuoi(int tuoi) {<br>        if (tuoi &gt; 0) {<br>            this.tuoi = tuoi;<br>        }<br>    }<br>}</pre>
+<p>Encapsulation giúp <strong data-start="3420" data-end="3458">bảo vệ dữ liệu bên trong đối tượng</strong>,<br data-start="3459" data-end="3462">đảm bảo mọi thay đổi đều phải qua kiểm soát.<br data-start="3508" data-end="3511">Nhờ đó chương trình <strong data-start="3533" data-end="3564">an toàn và đáng tin cậy hơn</strong>.</p>
+<p>Bạn còn có thể kết hợp cả hai! (Chuẩn OOP)</p>
+<pre>class Person {<br>    private String ten;<br>    private int tuoi;<br><br>    public String getTen() {<br>        return ten;<br>    }<br><br>    public void setTen(String ten) {<br>        this.ten = ten;<br>    }<br><br>    public int getTuoi() {<br>        return tuoi;<br>    }<br><br>    public void setTuoi(int tuoi) {<br>        if (tuoi &gt; 0) this.tuoi = tuoi;<br>    }<br>}<br><br>class Student extends Person {<br>    private String maSinhVien;<br>}</pre>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>5: Hàm và &quot;Vùng Đất&quot; Của Biến (Scope &amp; Closure)</title>
+        <author>
+            <name>Vy</name>
+        </author>
+        <link href="https://Tuskrus.github.io/5-ham-va-vung-dat-cua-bien-scope-and-closure.html"/>
+        <id>https://Tuskrus.github.io/5-ham-va-vung-dat-cua-bien-scope-and-closure.html</id>
+
+        <updated>2025-12-27T21:34:25+07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Tiếp theo mình học cách đóng gói code vào các Function và hiểu về "vùng đất" mà biến sinh sống. Arrow Function (=&gt;): Cách viết cực gọn, giúp code JavaScript trông hiện đại và chuyên nghiệp hơn. Hãy tưởng tượng Arrow Function giống như việc&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p data-path-to-node="26">Tiếp theo mình học cách đóng gói code vào các Function và hiểu về "vùng đất" mà biến sinh sống.</p>
+<ul data-path-to-node="5">
+<li>
+<p data-path-to-node="27,0,0"><strong data-path-to-node="27,0,0" data-index-in-node="0">Arrow Function (<code data-path-to-node="27,0,0" data-index-in-node="16">=&gt;</code>):</strong> Cách viết cực gọn, giúp code JavaScript trông hiện đại và chuyên nghiệp hơn. <span style="font-size: inherit;">Hãy tưởng tượng Arrow Function giống như việc bạn nhắn tin dùng từ viết tắt. Thay vì viết đầy đủ "Đang về nhà", bạn chỉ cần viết "Về". Nó ngắn hơn nhưng ai cũng hiểu.</span></p>
+<p data-path-to-node="5,0,0"><strong data-path-to-node="5,0,0" data-index-in-node="0">Cách viết cũ (Function Declaration):</strong></p>
+<div class="code-block ng-tns-c3098535048-162 ng-animate-disabled ng-trigger ng-trigger-codeBlockRevealAnimation" data-hveid="0" data-ved="0CAAQhtANahgKEwiFnpKf8d2RAxUAAAAAHQAAAAAQ6AM">
+<div class="code-block-decoration header-formatted gds-title-s ng-tns-c3098535048-162 ng-star-inserted"><span class="ng-tns-c3098535048-162">JavaScript</span></div>
+<div class="formatted-code-block-internal-container ng-tns-c3098535048-162">
+<div class="animated-opacity ng-tns-c3098535048-162">
+<pre class="ng-tns-c3098535048-162"><code class="code-container formatted ng-tns-c3098535048-162" role="text" data-test-id="code-content"><span class="hljs-function"><span class="hljs-keyword">function</span> <span class="hljs-title">tinhTong</span>(<span class="hljs-params">a, b</span>) </span>{
+    <span class="hljs-keyword">return</span> a + b;
+}
+</code></pre>
+</div>
+</div>
+</div>
+<p data-path-to-node="5,1,0"><strong data-path-to-node="5,1,0" data-index-in-node="0">Cách hiện đại (Arrow Function):</strong></p>
+<div class="code-block ng-tns-c3098535048-163 ng-animate-disabled ng-trigger ng-trigger-codeBlockRevealAnimation" data-hveid="0" data-ved="0CAAQhtANahgKEwiFnpKf8d2RAxUAAAAAHQAAAAAQ6QM">
+<div class="code-block-decoration header-formatted gds-title-s ng-tns-c3098535048-163 ng-star-inserted"><span class="ng-tns-c3098535048-163">JavaScript</span></div>
+<div class="formatted-code-block-internal-container ng-tns-c3098535048-163">
+<div class="animated-opacity ng-tns-c3098535048-163">
+<pre class="ng-tns-c3098535048-163"><code class="code-container formatted ng-tns-c3098535048-163" role="text" data-test-id="code-content"><span class="hljs-keyword">const</span> tinhTong = <span class="hljs-function">(<span class="hljs-params">a, b</span>) =&gt;</span> a + b;
+</code></pre>
+</div>
+</div>
+</div>
+<strong data-path-to-node="6,0" data-index-in-node="0">Tại sao nó hiện đại?</strong> Nếu hàm chỉ có một dòng, bạn không cần chữ <code data-path-to-node="6,0" data-index-in-node="64">function</code>, không cần cặp ngoặc <code data-path-to-node="6,0" data-index-in-node="94">{}</code> và thậm chí không cần chữ <code data-path-to-node="6,0" data-index-in-node="123">return</code>. Nó giúp code cực kỳ sạch khi kết hợp với <code data-path-to-node="6,0" data-index-in-node="172">map()</code> hay <code data-path-to-node="6,0" data-index-in-node="182">filter()</code>.
+<p> </p>
+</li>
+</ul>
+<p> </p>
+<ul data-path-to-node="5">
+<li>
+<p data-path-to-node="27,1,0"><strong data-path-to-node="27,1,0" data-index-in-node="0">Global vs Local Scope:</strong> Một bài học đắt giá là đừng bao giờ khai báo quá nhiều biến Global. Nó làm chương trình dễ bị lỗi và cực khó kiểm soát khi dự án lớn dần. Mình sẽ lấy ví dụ là "Cái ví" và "Cái tủ lạnh"<strong>Global Scope (Cái tủ lạnh chung):</strong> Bạn đặt một cái bánh vào tủ lạnh ở phòng khách. Bất kỳ ai trong nhà (hàm nào) cũng có thể lấy ăn. Nếu ai đó vô tình làm hỏng cái bánh, cả nhà sẽ bị ảnh hưởng còn <strong data-path-to-node="10,1,0" data-index-in-node="0">Local Scope (Cái ví cá nhân):</strong> Bạn để tiền trong ví của mình (bên trong một hàm <code data-path-to-node="10,1,0" data-index-in-node="79">{ }</code>). Người ở ngoài không thể biết bạn có bao nhiêu tiền trừ khi bạn tự lấy ra tiêu.</p>
+</li>
+</ul>
+<pre>let banhChung = "Cái bánh chung"; // Global Scope<br><br>function anSang() {<br>    let tienCaNhan = "50k"; // Local Scope<br>    console.log("Ăn bằng: " + tienCaNhan); // Ok<br>    console.log("Ăn cả: " + banhChung); // Ok<br>}<br><br>anSang();<br>console.log(tienCaNhan); // LỖI! Máy tính sẽ báo: "Tiền nào? Tôi không thấy ví của bạn" &lt;- real error, i promise</pre>
+<p><strong data-path-to-node="12,0" data-index-in-node="0">Lời khuyên xương máu:</strong> Đừng để mọi thứ vào "Tủ lạnh chung" (Global). Nếu chương trình có 100 hàm mà hàm nào cũng có quyền sửa biến đó, bạn sẽ không bao giờ biết ai đã làm hỏng dữ liệu của mình.</p>
+<ul data-path-to-node="5">
+<li>
+<p data-path-to-node="27,2,0"><strong data-path-to-node="27,2,0" data-index-in-node="0">Closure:</strong> Closure là một trong những khái niệm khó nhất trong JS, nhưng bạn có thể hiểu nó qua ví dụ <strong data-path-to-node="15" data-index-in-node="91">"Cái hộp ký ức"</strong>. Bình thường, sau khi hàm chạy xong, mọi biến bên trong sẽ biến mất. Nhưng Closure cho phép hàm "nhớ" những gì đã xảy ra.</p>
+</li>
+</ul>
+<pre>function taoMayDemTien() {<br>    let soTien = 0; // Biến này nằm trong "ký ức" của Closure<br><br>    return function() {<br>        soTien += 1000;<br>        return "Tổng tiền hiện tại: " + soTien;<br>    };<br>}<br><br>const mayCuaToi = taoMayDemTien();<br><br>console.log(mayCuaToi()); // Tổng tiền hiện tại: 1000<br>console.log(mayCuaToi()); // Tổng tiền hiện tại: 2000<br>console.log(mayCuaToi()); // Tổng tiền hiện tại: 3000<br><br></pre>
+<p><strong data-path-to-node="18,0" data-index-in-node="0">Giải thích:</strong> Dù hàm <code data-path-to-node="18,0" data-index-in-node="19">taoMayDemTien</code> đã chạy xong từ lâu, nhưng cái hàm con bên trong vẫn "nhớ" và truy cập được biến <code data-path-to-node="18,0" data-index-in-node="114">soTien</code>. Nó giống như một chiếc máy có bộ nhớ riêng mà người ngoài không thể chạm vào để sửa số liệu trực tiếp được.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title> 4: Phép Thuật Xử Lý Mảng Trong JavaScript</title>
+        <author>
+            <name>Vy</name>
+        </author>
+        <link href="https://Tuskrus.github.io/4-phep-thuat-xu-ly-mang-trong-javascript.html"/>
+        <id>https://Tuskrus.github.io/4-phep-thuat-xu-ly-mang-trong-javascript.html</id>
+
+        <updated>2025-12-27T21:22:50+07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Thay vì dùng vòng lặp for truyền thống, JS cung cấp các phương thức hiện đại giúp mã nguồn ngắn gọn hơn: map(): Thay đổi toàn bộ dữ liệu trong mảng chỉ với một dòng code. Ví dụ: Hãy tưởng tượng bạn có một danh&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Thay vì dùng vòng lặp <code data-path-to-node="19" data-index-in-node="22">for</code> truyền thống, JS cung cấp các phương thức hiện đại giúp mã nguồn ngắn gọn hơn:</p>
+<ul>
+<li>
+<p data-path-to-node="22,0,0"><strong data-path-to-node="22,0,0" data-index-in-node="0"><code data-path-to-node="22,0,0" data-index-in-node="0">map()</code></strong>: Thay đổi toàn bộ dữ liệu trong mảng chỉ với một dòng code. Ví dụ: Hãy tưởng tượng bạn có một danh sách giá sản phẩm ở đơn vị USD, và bạn muốn chuyển tất cả sang VND (giả sử tỉ giá là 25,000).</p>
+</li>
+</ul>
+<pre>const pricesUSD = [10, 20, 50, 100];<br><br>// Nhân mỗi phần tử với 25000<br>const pricesVND = pricesUSD.map(price =&gt; price * 25000);<br><br>console.log(pricesVND); <br>// Kết quả: [250000, 500000, 1250000, 2500000]</pre>
+<p><strong data-path-to-node="7,0" data-index-in-node="0">Giải thích:</strong> <code data-path-to-node="7,0" data-index-in-node="12">map()</code> đi qua từng "món đồ" trong giỏ hàng, thực hiện phép tính và bỏ kết quả mới vào một chiếc giỏ mới (<code data-path-to-node="7,0" data-index-in-node="116">pricesVND</code>). Để dễ hiểu hơn nữa mình sẽ so sánh nó với vòng lặp <code>for</code></p>
+<p>Bạn phải tự tay quản lý mọi thứ, rất dễ viết nhầm dấu chấm phẩy hay sai chỉ số <code data-path-to-node="7" data-index-in-node="79">i</code>.</p>
+<pre>const numbers = [1, 2, 3, 4];<br>const squared = []; // Bước 1: Phải tự tạo mảng rỗng<br><br>for (let i = 0; i &lt; numbers.length; i++) { // Bước 2: Quản lý biến đếm i<br>    const result = numbers[i] * numbers[i]; // Bước 3: Tính toán<br>    squared.push(result); // Bước 4: Tự tay đẩy vào mảng mới<br>}<br><br>console.log(squared); //kết quả [1, 4, 9, 16]</pre>
+<p>Thay vì bạn dùng kiểu hiện đại hơn (map)</p>
+<pre>const numbers = [1, 2, 3, 4];<br><br>const squared = numbers.map(n =&gt; n * n); <br><br>console.log(squared); //kết quả [1, 4, 9, 16]</pre>
+<p>Mã nguồn cực kỳ sạch sẽ, tập trung hoàn toàn vào logic biến đổi dữ liệu.</p>
+<ul>
+<li>
+<p data-path-to-node="22,1,0"><strong data-path-to-node="22,1,0" data-index-in-node="0"><code data-path-to-node="22,1,0" data-index-in-node="0">filter()</code></strong>: Giống như một chiếc rây lọc, chỉ giữ lại những phần tử bạn cần (ví dụ: Giả sử bạn đang làm tính năng lọc sản phẩm trên một trang thương mại điện tử. Bạn chỉ muốn hiển thị những món đồ đang có chương trình giảm giá (Sale)).</p>
+</li>
+</ul>
+<pre>const products = [<br>    { name: 'iPhone 15', isSale: true },<br>    { name: 'Case Silicon', isSale: false },<br>    { name: 'Sạc dự phòng', isSale: true },<br>    { name: 'Tai nghe', isSale: false }<br>];<br><br>// Chỉ giữ lại các sản phẩm có isSale là true<br>const saleItems = products.filter(item =&gt; item.isSale === true);<br><br>console.log(saleItems);<br>// Kết quả: [{ name: 'iPhone 15', ... }, { name: 'Sạc dự phòng', ... }]</pre>
+<p> </p>
+<ul>
+<li>
+<p data-path-to-node="22,2,0"><strong data-path-to-node="22,2,0" data-index-in-node="0">Tính bất biến (Immutability):</strong> Các hàm này không thay đổi mảng gốc mà tạo ra mảng mới. Đây là tư duy cực kỳ quan trọng trong các thư viện như React.</p>
+</li>
+</ul>
+<p>sau khi các bạn 'nâng cấp' lên dùng dùng những lệnh này thay vì <code>for</code> mình chắc chắn (70% chắc) với các bạn sẽ có cảm thấy code của mình "sang" hẳn lên. Không còn những vòng lặp <code data-path-to-node="21" data-index-in-node="88">for</code> dài dằng dặc để duyệt mảng nữa.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>3: Vòng Lặp – Làm Sao Để Máy Tính &quot;Cày&quot; Thay Mình?</title>
+        <author>
+            <name>Vy</name>
+        </author>
+        <link href="https://Tuskrus.github.io/3-vong-lap-lam-sao-de-may-tinh-cay-thay-minh.html"/>
+        <id>https://Tuskrus.github.io/3-vong-lap-lam-sao-de-may-tinh-cay-thay-minh.html</id>
+
+        <updated>2025-12-27T21:07:56+07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Trong khoa học máy tính , vòng lặp for hay while là một câu lệnh điều khiển luồng để chỉ định phép lặp . Cụ thể, vòng lặp for hoạt động bằng cách chạy một đoạn mã lặp đi lặp lại cho đến khi một&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Trong khoa học máy tính , vòng lặp <code>for</code> hay <code>while</code> <strong>là một câu lệnh điều khiển luồng để chỉ định phép lặp</strong> . Cụ thể, vòng lặp for hoạt động bằng cách chạy một đoạn mã lặp đi lặp lại cho đến khi một điều kiện nhất định được thỏa mãn. ví dụ như:</p>
+<ul>
+<li><strong data-path-to-node="17,0,0" data-index-in-node="0">For Loop:</strong> Cực kỳ hữu dụng khi bạn biết chính xác mình cần lặp bao nhiêu lần.</li>
+</ul>
+<pre class="align-left"><code>for (int i = 0; i &lt; 5; i++) {</code><br><code>    System.out.println("Lần lặp: " + i);</code><br><code>}</code></pre>
+<p>Vòng lặp này sẽ in ra màn hình <strong data-path-to-node="0" data-index-in-node="31">5 dòng</strong>, bắt đầu từ giá trị <code data-path-to-node="0" data-index-in-node="58">0</code> và kết thúc khi <code data-path-to-node="0" data-index-in-node="76">i</code> đạt đến <code data-path-to-node="0" data-index-in-node="86">4</code>.</p>
+<pre>Lần lặp: 0<br>Lần lặp: 1<br>Lần lặp: 2<br>Lần lặp: 3<br>Lần lặp: 4</pre>
+<h3 data-path-to-node="4">Phân tích từng bước chạy của máy tính:</h3>
+<p data-path-to-node="5">Để hiểu tại sao nó ra kết quả như vậy, hãy nhìn vào quy trình 3 bước của lệnh <code data-path-to-node="5" data-index-in-node="78">for</code>:</p>
+<ol start="1" data-path-to-node="6">
+<li>
+<p data-path-to-node="6,0,0"><strong data-path-to-node="6,0,0" data-index-in-node="0">Khởi tạo (<code data-path-to-node="6,0,0" data-index-in-node="10">int i = 0</code>):</strong> Biến <code data-path-to-node="6,0,0" data-index-in-node="27">i</code> bắt đầu từ 0.</p>
+</li>
+<li>
+<p data-path-to-node="6,1,0"><strong data-path-to-node="6,1,0" data-index-in-node="0">Kiểm tra điều kiện (<code data-path-to-node="6,1,0" data-index-in-node="20">i &lt; 5</code>):</strong> * Lần 1: <code data-path-to-node="6,1,0" data-index-in-node="37">0 &lt; 5</code> (Đúng) -&gt; In ra "Lần lặp: 0".</p>
+<ul data-path-to-node="6,1,1">
+<li>
+<p data-path-to-node="6,1,1,0,0">Lần 2: <code data-path-to-node="6,1,1,0,0" data-index-in-node="7">1 &lt; 5</code> (Đúng) -&gt; In ra "Lần lặp: 1".</p>
+</li>
+<li>
+<p data-path-to-node="6,1,1,1,0">...</p>
+</li>
+<li>
+<p data-path-to-node="6,1,1,2,0">Lần 5: <code data-path-to-node="6,1,1,2,0" data-index-in-node="7">4 &lt; 5</code> (Đúng) -&gt; In ra "Lần lặp: 4".</p>
+</li>
+</ul>
+</li>
+<li>
+<p data-path-to-node="6,2,0"><strong data-path-to-node="6,2,0" data-index-in-node="0">Cập nhật (<code data-path-to-node="6,2,0" data-index-in-node="10">i++</code>):</strong> Sau mỗi lần in, <code data-path-to-node="6,2,0" data-index-in-node="32">i</code> tăng thêm 1 đơn vị.</p>
+<ul data-path-to-node="6,2,1">
+<li>
+<p data-path-to-node="6,2,1,0,0">Khi <code data-path-to-node="6,2,1,0,0" data-index-in-node="4">i</code> tăng lên bằng <strong data-path-to-node="6,2,1,0,0" data-index-in-node="20">5</strong>, điều kiện <code data-path-to-node="6,2,1,0,0" data-index-in-node="33">5 &lt; 5</code> là <strong data-path-to-node="6,2,1,0,0" data-index-in-node="42">Sai (False)</strong>. Vòng lặp dừng lại ngay lập tức và không in số 5.</p>
+</li>
+</ul>
+</li>
+</ol>
+<p><img loading="lazy" src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcT8RMqbieellbyGRN8ZHb8UxaKS0JCevMSMcsgkgiVL3G-Q7bFUHlXb-KiLfMD3yu09aNHTJBp0_xa-SgQErrlfYaMvH_MmYg8hJflnu1vsoTqG3hk" alt="Image of for loop flow chart in programming" width="700" height="700" data-is-external-image="true"></p>
+<p>Trong lập trình (cả Java và JS), chúng ta hầu như luôn bắt đầu đếm từ <strong data-path-to-node="8,0" data-index-in-node="98">0</strong> thay vì 1. Đây là thói quen cực kỳ quan trọng khi bạn làm việc với mảng (Array) ở bài tiếp theo!</p>
+<ul>
+<li>
+<p data-path-to-node="17,1,0"><strong data-path-to-node="17,1,0" data-index-in-node="0">While Loop:</strong> Đây là "vua" của những tình huống vô định. Ví dụ: "Trong khi người dùng chưa nhập đúng mật khẩu, hãy bắt họ nhập lại". Ví dụ</p>
+</li>
+</ul>
+<p data-path-to-node="3">Nếu vòng lặp <code data-path-to-node="3" data-index-in-node="13">for</code> là một kế hoạch định sẵn, thì <strong data-path-to-node="3" data-index-in-node="47">vòng lặp While</strong> hoạt động dựa trên một điều kiện mở. Nó sẽ kiểm tra điều kiện trước, nếu đúng thì mới thực hiện công việc.</p>
+<h3 data-path-to-node="4">Cách hoạt động của While Loop</h3>
+<p data-path-to-node="5">Hãy xem cùng một nhiệm vụ là in ra 5 dòng từ 0 đến 4, nhưng lần này sử dụng <code data-path-to-node="5" data-index-in-node="76">while</code>:</p>
+<pre data-path-to-node="5">int i = 0; // 1. Khởi tạo bên ngoài<br><br>while (i &lt; 5) { // 2. Kiểm tra điều kiện<br>    System.out.println("Lần lặp: " + i); // Thực thi mã<br>    <br>    i++; // 3. Cập nhật giá trị<br>}</pre>
+<p data-path-to-node="5">Kết quả in ra hoàn toàn giống với <code data-path-to-node="7" data-index-in-node="34">for</code>:</p>
+<pre data-path-to-node="5">Lần lặp: 0<br>Lần lặp: 1<br>Lần lặp: 2<br>Lần lặp: 3<br>Lần lặp: 4</pre>
+<p data-path-to-node="5"><img loading="lazy" src="https://code-knowledge.com/wp-content/uploads/2021/02/While-loop-Java-Programming.svg" alt="While loop in Java: repeats the code multiple times - Learn Java and Python  for free" data-is-external-image="true"></p>
+<ul>
+<li>
+<p data-path-to-node="17,2,0"><strong data-path-to-node="17,2,0" data-index-in-node="0">Lưu Ý:</strong> Đừng bao giờ quên cập nhật biến điều kiện trong <code data-path-to-node="17,2,0" data-index-in-node="56">while</code>, nếu không bạn sẽ rơi vào "vòng lặp vô tận" (Infinite Loop) khiến máy treo cứng!</p>
+</li>
+</ul>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>2: Sự Kỷ Luật Của Kiểu Dữ Liệu Trong Java</title>
+        <author>
+            <name>Vy</name>
+        </author>
+        <link href="https://Tuskrus.github.io/2-su-ky-luat-cua-kieu-du-lieu-trong-java.html"/>
+        <id>https://Tuskrus.github.io/2-su-ky-luat-cua-kieu-du-lieu-trong-java.html</id>
+
+        <updated>2025-12-27T20:50:12+07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Tại sao lại gọi là "Kỷ luật"? Sự kỷ luật này thể hiện qua việc Java là một ngôn ngữ kiểu tĩnh (statically typed) và mạnh (strongly typed). Điều này có nghĩa là mọi biến số đều phải có một "danh tính" rõ ràng ngay&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <ul class="KsbFXc U6u95" data-processed="true">
+<li data-hveid="CAMQCA" data-processed="true">
+<h3 data-path-to-node="4">Tại sao lại gọi là "Kỷ luật"?</h3>
+<p data-path-to-node="5">Sự kỷ luật này thể hiện qua việc Java là một ngôn ngữ <strong data-path-to-node="5" data-index-in-node="54">kiểu tĩnh (statically typed)</strong> và <strong data-path-to-node="5" data-index-in-node="86">mạnh (strongly typed)</strong>. Điều này có nghĩa là mọi biến số đều phải có một "danh tính" rõ ràng ngay từ khi khai báo và danh tính đó không thể thay đổi tùy tiện.</p>
+<h3 data-path-to-node="6">1. Hệ thống 8 kiểu dữ liệu nguyên thủy (Primitive Types)</h3>
+<p data-path-to-node="7">Java phân chia dữ liệu cực kỳ chi tiết thành 8 loại cơ bản. Mỗi loại đều có "vùng an toàn" và kích thước bộ nhớ riêng biệt:</p>
+<ul data-path-to-node="8">
+<li>
+<p data-path-to-node="8,0,0"><strong data-path-to-node="8,0,0" data-index-in-node="0">Nhóm số nguyên:</strong> <code data-path-to-node="8,0,0" data-index-in-node="16">byte</code> (1 byte), <code data-path-to-node="8,0,0" data-index-in-node="31">short</code> (2 bytes), <code data-path-to-node="8,0,0" data-index-in-node="48">int</code> (4 bytes), <code data-path-to-node="8,0,0" data-index-in-node="63">long</code> (8 bytes). Nếu bạn chỉ cần lưu tuổi người dùng, <code data-path-to-node="8,0,0" data-index-in-node="116">int</code> là đủ, nhưng nếu là khoảng cách giữa các vì sao, bạn chắc chắn cần đến <code data-path-to-node="8,0,0" data-index-in-node="191">long</code>.</p>
+</li>
+<li>
+<p data-path-to-node="8,1,0"><strong data-path-to-node="8,1,0" data-index-in-node="0">Nhóm số thực:</strong> <code data-path-to-node="8,1,0" data-index-in-node="14">float</code> (32-bit) và <code data-path-to-node="8,1,0" data-index-in-node="32">double</code> (64-bit). Hãy dùng <code data-path-to-node="8,1,0" data-index-in-node="58">double</code> nếu bạn cần độ chính xác cao trong các phép tính toán học.</p>
+</li>
+<li>
+<p data-path-to-node="8,2,0"><strong data-path-to-node="8,2,0" data-index-in-node="0">Ký tự &amp; Đúng/Sai:</strong> <code data-path-to-node="8,2,0" data-index-in-node="18">char</code> (lưu một ký tự duy nhất) và <code data-path-to-node="8,2,0" data-index-in-node="51">boolean</code> (chỉ có <code data-path-to-node="8,2,0" data-index-in-node="67">true</code> hoặc <code data-path-to-node="8,2,0" data-index-in-node="77">false</code>).</p>
+</li>
+</ul>
+<h3 data-path-to-node="9">2. Kiểu tham chiếu (Reference Types)</h3>
+<p data-path-to-node="10">Khác với các kiểu nguyên thủy lưu giá trị trực tiếp, các kiểu tham chiếu như <strong data-path-to-node="10" data-index-in-node="77">Classes</strong>, <strong data-path-to-node="10" data-index-in-node="86">Interfaces</strong>, và <strong data-path-to-node="10" data-index-in-node="101">Arrays</strong> lại lưu trữ "địa chỉ" dẫn đến nơi dữ liệu thực sự tồn tại. Đây là nền tảng để chúng ta quản lý những cấu trúc dữ liệu phức tạp hơn sau này.</p>
+<h3 data-path-to-node="11">3. Sự phân biệt rõ ràng - Chìa khóa của hiệu suất</h3>
+<p data-path-to-node="12">Mỗi kiểu dữ liệu trong Java đều có kích thước và phạm vi giá trị riêng (như <code data-path-to-node="12" data-index-in-node="76">int</code> chiếm 4 byte, trong khi <code data-path-to-node="12" data-index-in-node="104">long</code> chiếm 8 byte). Việc bắt buộc lập trình viên phải chọn đúng kiểu dữ liệu giúp:</p>
+<ul data-path-to-node="13">
+<li>
+<p data-path-to-node="13,0,0"><strong data-path-to-node="13,0,0" data-index-in-node="0">Tối ưu bộ nhớ:</strong> Không lãng phí không gian cho những dữ liệu nhỏ.</p>
+</li>
+<li>
+<p data-path-to-node="13,1,0"><strong data-path-to-node="13,1,0" data-index-in-node="0">Độ chính xác tuyệt đối:</strong> Tránh việc thất thoát dữ liệu khi thực hiện các phép tính lớn.</p>
+</li>
+</ul>
+</li>
+</ul>
+<p>Tóm lại, "sự kỷ luật" này giúp code Java trở nên an toàn, dễ bảo trì, vì trình biên dịch thực thi các quy tắc chặt chẽ, giảm thiểu sai sót liên quan đến kiểu dữ liệu trong quá trình phát triển.<span class="uJ19be notranslate" data-wiz-uids="Pg9w6_28,Pg9w6_29,Pg9w6_2a" data-processed="true"><span class="vKEkVd" data-animation-atomic="" data-wiz-attrbind="class=Pg9w6_28/TKHnVd;" data-processed="true"> </span></span></p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>1. Cơ bản về biến trong JavaScript</title>
+        <author>
+            <name>Vy</name>
+        </author>
+        <link href="https://Tuskrus.github.io/1-co-ban-ve-bien-trong-javascript.html"/>
+        <id>https://Tuskrus.github.io/1-co-ban-ve-bien-trong-javascript.html</id>
+
+        <updated>2025-12-27T20:47:26+07:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Trong JavaScript, biến là nơi lưu trữ dữ liệu. Kể từ phiên bản ES6, chúng ta có 3 cách chính để khai báo: let: Khai báo biến có thể thay đổi giá trị (thay thế cho var cũ). const: Khai báo hằng số (giá trị&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p data-path-to-node="6">Trong JavaScript, biến là nơi lưu trữ dữ liệu. Kể từ phiên bản ES6, chúng ta có 3 cách chính để khai báo:</p>
+<ul data-path-to-node="7">
+<li>
+<p data-path-to-node="7,0,0"><strong data-path-to-node="7,0,0" data-index-in-node="0"><code data-path-to-node="7,0,0" data-index-in-node="0">let</code></strong>: Khai báo biến có thể thay đổi giá trị (thay thế cho <code data-path-to-node="7,0,0" data-index-in-node="57">var</code> cũ).</p>
+</li>
+<li>
+<p data-path-to-node="7,1,0"><strong data-path-to-node="7,1,0" data-index-in-node="0"><code data-path-to-node="7,1,0" data-index-in-node="0">const</code></strong>: Khai báo hằng số (giá trị không đổi sau khi gán).</p>
+</li>
+<li>
+<p data-path-to-node="7,2,0"><strong data-path-to-node="7,2,0" data-index-in-node="0"><code data-path-to-node="7,2,0" data-index-in-node="0">var</code></strong>: Cách cũ, có phạm vi hàm (function scope), hiện ít được khuyến khích dùng.</p>
+</li>
+</ul>
+<p>Khi mới học mình nghỉ chỉ cần có var là đủ và mình không hiểu tại sao lại chia thêm '<code>let</code>' và '<code>const</code>', nhưng sau khi đã học qua thì mình thấy rằng khi dùng <code><strong>var</strong></code>  có thể được gọi trước khi khai báo (trả về <code data-path-to-node="7,0,0" data-index-in-node="73">undefined</code>), gây ra những lỗi cực kỳ khó chịu. Nhưng với <code data-path-to-node="7,1,0" data-index-in-node="17">let</code> và <code data-path-to-node="7,1,0" data-index-in-node="24">const</code>, biến chỉ tồn tại trong cặp ngoặc <code data-path-to-node="7,1,0" data-index-in-node="64">{}</code>. Điều này giúp quản lý bộ nhớ tốt hơn và tránh xung đột tên biến.</p>
+<p>Mình khuyên các bạn luôn dùng <code data-path-to-node="7,2,0" data-index-in-node="22">const</code> mặc định. Chỉ chuyển sang <code data-path-to-node="7,2,0" data-index-in-node="54">let</code> khi bạn chắc chắn giá trị đó cần được gán lại.</p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+</feed>
